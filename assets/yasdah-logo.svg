@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 86" width="80" height="86" role="img" aria-label="Yasdah">
+  <path id="left-face" class="ysd-lf" fill="#0b8a7a" d="M30,50 L30,86 L1.942,69.165 Q0,68 0.000,65.735 L0,29 Z"/>
+  <path id="right-face" class="ysd-rf" fill="#06695e" d="M50.000,50 L50.000,86 L78.058,69.165 Q80.000,68 80.000,65.735 L80.000,29 Z"/>
+  <path id="echo-1" class="ysd-e1" fill="#c47f1f" d="M40,32 L15.385,14.769 L7.692,19.385 L40,42 L72.308,19.385 L64.615,14.769 Z"/>
+  <path id="echo-2" class="ysd-e2" fill="#e3a23f" d="M40,18 L26.154,8.308 L18.462,12.923 L40,28 L61.538,12.923 L53.846,8.308 Z"/>
+  <path id="echo-2-highlight" class="ysd-e2h" fill="#f0c06a" d="M40,18 L26.154,8.308 L23.846,9.692 L37,18.900 Q40,21 43,18.900 L56.154,9.692 L53.846,8.308 Z"/>
+  <path id="echo-3" class="ysd-e3" fill="#f0c06a" d="M40,0 L29.231,6.462 L40,14 L50.769,6.462 Z"/>
+</svg>
